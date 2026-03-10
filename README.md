@@ -12,10 +12,8 @@
 
 ### GitHub
 
-<a href="https://github.com/matteodelucchi">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=matteodelucchi&show_icons=true&hide_border=true&hide_title=true&include_all_commits=true&count_private=true&theme=default" height="160" alt="GitHub stats" />
-</a>
-<a href="https://github.com/matteodelucchi">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matteodelucchi&layout=compact&hide_border=true&hide_title=true&langs_count=8&theme=default" height="160" alt="Top languages" />
-</a>
+<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=matteodelucchi&show_icons=true&locale=en" alt="matteodelucchi" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=matteodelucchi&" alt="matteodelucchi" /></p>
+
 
